@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+>>>>>>> a2e56e5<<<<<<< HEAD
 # student-nevigater
 student scheme nevigater
 =======
