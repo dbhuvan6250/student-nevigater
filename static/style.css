@@ -1207,7 +1207,7 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
     isolation: isolate;
 }
 
-.civix-students-photo {
+.civix-photo {
     position: absolute;
     z-index: 0;
     right: 0;
