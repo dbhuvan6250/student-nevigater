@@ -32,9 +32,17 @@ body {
   overflow-x: hidden;
   color: var(--text);
   background:
-    radial-gradient(circle at 85% 20%, #c8f6ed, transparent 35%),
-    linear-gradient(120deg, #f0faff, #e4f8f5 65%, #d5f4ee);
-    color: #102f49;;
+    radial-gradient(
+        circle at 85% 15%,
+        #e4f5ff 0%,
+        transparent 35%
+    ),
+    radial-gradient(
+        circle at 10% 90%,
+        #e9f9f4 0%,
+        transparent 35%
+    ),
+    #ffffff;
 }
 button, input, select, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -1018,4 +1026,90 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
 .civix-hero .btn-primary {
     background: #087d78;
     color: #ffffff;
+}
+/* CIVIX — CLEAN WHITE HOMEPAGE THEME */
+
+.civix-hero {
+    background: #ffffff;
+    color: #24364b;
+}
+
+.civix-hero .eyebrow {
+    color: #477da8;
+}
+
+.civix-hero h1 {
+    color: #24364b;
+}
+
+.civix-hero h1 em {
+    color: #5796c5;
+}
+
+.civix-hero .hero-text {
+    color: #68788a;
+}
+
+.civix-hero .trust-row {
+    color: #64758a;
+}
+
+.civix-hero .text-link {
+    color: #477da8;
+}
+
+.civix-hero .btn-primary {
+    background: #477da8;
+    color: #ffffff;
+}
+
+.civix-hero .hero-circle {
+    border-color: #e3edf5;
+}
+
+.civix-hero .hero-main-card {
+    background: linear-gradient(145deg, #f5faff, #eaf4fc);
+    border: 1px solid #dceaf5;
+    box-shadow: 0 20px 55px rgba(55, 95, 130, .10);
+}
+
+.civix-hero .hero-card-label,
+.civix-hero .hero-card-footer {
+    color: #477da8;
+}
+
+.civix-hero .hero-card-icon {
+    background: #dceefa;
+    color: #477da8;
+}
+
+.civix-hero .hero-main-card h2 {
+    color: #24364b;
+}
+
+.civix-hero .hero-main-card p {
+    color: #68788a;
+}
+
+.civix-stats strong {
+    color: #477da8;
+}
+
+.discovery-card {
+    background: #ffffff;
+    border-color: #e8eef4;
+}
+
+.discovery-large {
+    background: #f4f9fd;
+}
+
+.discovery-icon {
+    background: #e8f3fb;
+    color: #477da8;
+}
+
+.discovery-card .card-tag,
+.discovery-card a {
+    color: #477da8;
 }
