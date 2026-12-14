@@ -1171,3 +1171,33 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
 .civix-hero .hero-circle {
     border-color: rgba(40, 124, 99, .16);
 }
+/* CIVIX — SOFT FLOATING ANIMATION */
+
+.civix-hero .hero-main-card {
+    animation: civixFloat 5s ease-in-out infinite;
+}
+
+.civix-hero .note-top {
+    animation: civixFloat 4s ease-in-out infinite;
+}
+
+.civix-hero .note-bottom {
+    animation: civixFloat 5s ease-in-out infinite reverse;
+}
+
+@keyframes civixFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .civix-hero .hero-main-card,
+    .civix-hero .floating-note {
+        animation: none;
+    }
+}
