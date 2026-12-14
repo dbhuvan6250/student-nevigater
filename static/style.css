@@ -1,4 +1,59 @@
+/* CIVIX FIX: PAGE ALIGNMENT */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
 
+.container {
+    width: min(1160px, calc(100% - 48px)) !important;
+    max-width: 100%;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.page-hero {
+    width: 100%;
+    text-align: center !important;
+}
+
+.page-hero .container {
+    text-align: center !important;
+}
+
+.page-hero h1 {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.page-hero p {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.about-intro,
+.about-grid,
+.about-callout,
+.directory-wrap {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.search-bar {
+    width: 100%;
+    max-width: 100%;
+}
+
+.search-field {
+    min-width: 0;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: calc(100% - 32px) !important;
+    }
+}
 /* =====================================
    CIVIX - STUDENT SCHOLARSHIP NAVIGATOR
    Main Website Stylesheet
