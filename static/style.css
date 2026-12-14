@@ -31,18 +31,7 @@ body {
   width: 100%;
   overflow-x: hidden;
   color: var(--text);
-  background:
-    radial-gradient(
-        circle at 85% 15%,
-        #e4f5ff 0%,
-        transparent 35%
-    ),
-    radial-gradient(
-        circle at 10% 90%,
-        #e9f9f4 0%,
-        transparent 35%
-    ),
-    #ffffff;
+  
 }
 button, input, select, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -1112,4 +1101,73 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
 .discovery-card .card-tag,
 .discovery-card a {
     color: #477da8;
+}
+
+/* CIVIX — NAVY GREEN BRAND COLOURS */
+
+/* Main heading */
+.civix-hero h1 {
+    color: #123c35;
+}
+
+/* Highlighted heading */
+.civix-hero h1 em {
+    background: linear-gradient(
+        90deg,
+        #123c35,
+        #287c63,
+        #79a995
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Main floating card */
+.civix-hero .hero-main-card {
+    background: linear-gradient(
+        145deg,
+        #123c35,
+        #205b49,
+        #397e64
+    );
+    border: 1px solid #527e6c;
+}
+
+/* Card heading and text */
+.civix-hero .hero-main-card h2 {
+    color: #ffffff;
+}
+
+.civix-hero .hero-main-card p {
+    color: #e0eee7;
+}
+
+/* Card icon */
+.civix-hero .hero-card-icon {
+    background: #d6eee2;
+    color: #174b3c;
+}
+
+/* Card labels */
+.civix-hero .hero-card-label,
+.civix-hero .hero-card-footer {
+    color: #b8e6ce;
+}
+
+/* Three floating cards */
+.civix-hero .floating-note {
+    background: #f0f7f3;
+    border: 1px solid #d1e4d9;
+    color: #174b3c;
+    box-shadow: 0 15px 35px rgba(18, 60, 53, .12);
+}
+
+.civix-hero .floating-note small {
+    color: #638174;
+}
+
+/* Decorative circles */
+.civix-hero .hero-circle {
+    border-color: rgba(40, 124, 99, .16);
 }
