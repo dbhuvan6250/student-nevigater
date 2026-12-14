@@ -1,4 +1,7 @@
-
+/* Fix chatbot close button */
+.chat-panel[hidden] {
+    display: none !important;
+}/*
 /* =================================
    CIVIX HOMEPAGE REDESIGN
 ================================= */
