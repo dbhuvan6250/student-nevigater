@@ -31,10 +31,10 @@ body {
   width: 100%;
   overflow-x: hidden;
   color: var(--text);
-  background: var(--white);
-  font-family: 'DM Sans', sans-serif;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(circle at 85% 20%, #c8f6ed, transparent 35%),
+    linear-gradient(120deg, #f0faff, #e4f8f5 65%, #d5f4ee);
+color: #102f49;;
 }
 button, input, select, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
