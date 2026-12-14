@@ -93,4 +93,4 @@ main { width: 100%; min-width: 0; overflow-x: clip; }
 }
 .nav-links { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); }
 .nav-links a {
-  color: var(--text);
+  color: var(--text)};
