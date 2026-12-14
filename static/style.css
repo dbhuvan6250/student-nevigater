@@ -34,29 +34,7 @@ body {
   background:
     radial-gradient(circle at 85% 20%, #c8f6ed, transparent 35%),
     linear-gradient(120deg, #f0faff, #e4f8f5 65%, #d5f4ee);
-.civix-hero .eyebrow {
-    color: #087d78;
-}
-
-.civix-hero h1 {
-    color: #102f49;
-}
-
-.civix-hero h1 em {
-    color: #079b91;
-}
-
-.civix-hero .hero-text {
-    color: #526b79;
-}
-
-.civix-hero .text-link {
-    color: #087d78;
-}
-
-.civix-hero .trust-row {
-    color: #526b79;
-}color: #102f49;;
+    color: #102f49;;
 }
 button, input, select, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
