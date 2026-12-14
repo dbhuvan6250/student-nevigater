@@ -573,3 +573,419 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
   .scheme-facts { grid-template-columns: 1fr; }
   .profile-form { padding: 20px 16px; }
 }
+
+/* =========================================
+   CIVIX — NEW HOMEPAGE DESIGN
+   Homepage only
+========================================= */
+
+.civix-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 50px;
+    min-height: 570px;
+    padding: 85px 8%;
+    margin: 25px auto;
+    border-radius: 28px;
+    background:
+        radial-gradient(circle at 80% 15%, rgba(35, 201, 179, .20), transparent 32%),
+        linear-gradient(125deg, #071c32 0%, #102f49 55%, #075b66 100%);
+    color: #ffffff;
+}
+
+.civix-hero .hero-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 620px;
+}
+
+.civix-hero .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #65e4d0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.civix-hero .pulse {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #5de5cb;
+    box-shadow: 0 0 15px #5de5cb;
+}
+
+.civix-hero h1 {
+    margin: 25px 0;
+    color: #ffffff;
+    font-size: clamp(42px, 5.2vw, 72px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    font-weight: 800;
+}
+
+.civix-hero h1 em {
+    color: #65e4d0;
+    font-style: normal;
+}
+
+.civix-hero .hero-text {
+    max-width: 510px;
+    color: #d0dce6;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.civix-hero .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.civix-hero .btn-primary {
+    background: #62dfc8;
+    color: #082b3a;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 24px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.civix-hero .btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(98, 223, 200, .25);
+}
+
+.civix-hero .text-link {
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.civix-hero .trust-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 35px;
+    color: #c5d7df;
+    font-size: 12px;
+}
+
+
+/* HERO VISUAL */
+
+.civix-hero .hero-art {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 410px;
+}
+
+.civix-hero .hero-circle {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 50%;
+}
+
+.civix-hero .circle-one {
+    width: 390px;
+    height: 390px;
+}
+
+.civix-hero .circle-two {
+    width: 300px;
+    height: 300px;
+    border-style: dashed;
+}
+
+.civix-hero .hero-main-card {
+    position: relative;
+    z-index: 1;
+    width: min(310px, 85%);
+    min-height: 340px;
+    padding: 32px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 24px;
+    background: linear-gradient(145deg, rgba(255,255,255,.19), rgba(255,255,255,.07));
+    backdrop-filter: blur(18px);
+    box-shadow: 0 25px 70px rgba(0,0,0,.25);
+    transform: rotate(-4deg);
+}
+
+.civix-hero .hero-card-label {
+    color: #79ebd7;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.civix-hero .hero-card-icon {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    margin: 35px 0 25px;
+    border-radius: 18px;
+    background: #65e4d0;
+    color: #082b3a;
+    font-size: 32px;
+}
+
+.civix-hero .hero-main-card h2 {
+    color: white;
+    font-size: 32px;
+    line-height: 1.15;
+}
+
+.civix-hero .hero-main-card p {
+    color: #d3e7e8;
+    line-height: 1.8;
+}
+
+.civix-hero .hero-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 18px;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.2);
+    color: #70e4d1;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.civix-hero .floating-note {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 18px;
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 15px;
+    background: #ffffff;
+    color: #102d43;
+    box-shadow: 0 15px 40px rgba(0,0,0,.18);
+}
+
+.civix-hero .note-top {
+    top: 45px;
+    right: -5px;
+}
+
+.civix-hero .note-bottom {
+    bottom: 35px;
+    left: -15px;
+}
+
+.civix-hero .note-icon {
+    font-size: 25px;
+}
+
+.civix-hero .floating-note strong,
+.civix-hero .floating-note small {
+    display: block;
+}
+
+.civix-hero .floating-note strong {
+    font-size: 12px;
+}
+
+.civix-hero .floating-note small {
+    margin-top: 4px;
+    color: #71808d;
+    font-size: 10px;
+}
+
+
+/* STATISTICS */
+
+.civix-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 35px 20px;
+    border-bottom: 1px solid #e8eeee;
+}
+
+.civix-stats .stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.civix-stats strong {
+    color: #087d78;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.civix-stats span {
+    color: #647681;
+    font-size: 13px;
+}
+
+
+/* DISCOVERY SECTION */
+
+.discovery-section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.discovery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.discovery-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 290px;
+    padding: 30px;
+    border: 1px solid #e5eeee;
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 0 12px 35px rgba(16, 47, 73, .05);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.discovery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 22px 45px rgba(16, 47, 73, .12);
+}
+
+.discovery-large {
+    background: linear-gradient(145deg, #e1f8f2, #f6fffc);
+}
+
+.discovery-icon {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    background: #d5f4ed;
+    color: #087d78;
+    font-size: 29px;
+}
+
+.discovery-card .card-tag {
+    color: #07877e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.discovery-card h3 {
+    margin: 15px 0 10px;
+    color: #102f49;
+    font-size: 21px;
+}
+
+.discovery-card p {
+    color: #687b87;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.discovery-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #087d78;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE HOMEPAGE */
+
+@media (max-width: 850px) {
+    .civix-hero {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 65px 7%;
+    }
+
+    .civix-hero .hero-copy {
+        max-width: 100%;
+    }
+
+    .civix-hero .hero-art {
+        min-height: 390px;
+    }
+
+    .discovery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .discovery-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 560px) {
+    .civix-hero {
+        padding: 48px 24px;
+        border-radius: 18px;
+    }
+
+    .civix-hero h1 {
+        font-size: 43px;
+        letter-spacing: -1.5px;
+    }
+
+    .civix-hero .hero-art {
+        min-height: 340px;
+    }
+
+    .civix-hero .circle-one {
+        width: 300px;
+        height: 300px;
+    }
+
+    .civix-hero .circle-two {
+        width: 240px;
+        height: 240px;
+    }
+
+    .civix-hero .note-top {
+        right: -5px;
+    }
+
+    .civix-hero .note-bottom {
+        left: -5px;
+    }
+
+    .civix-stats {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .discovery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .discovery-card:last-child {
+        grid-column: auto;
+    }
+}
