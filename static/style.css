@@ -989,3 +989,33 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
         grid-column: auto;
     }
 }
+/* CIVIX LIGHT HOMEPAGE TEXT COLOURS */
+
+.civix-hero .eyebrow {
+    color: #087d78;
+}
+
+.civix-hero h1 {
+    color: #102f49;
+}
+
+.civix-hero h1 em {
+    color: #079b91;
+}
+
+.civix-hero .hero-text {
+    color: #526b79;
+}
+
+.civix-hero .text-link {
+    color: #087d78;
+}
+
+.civix-hero .trust-row {
+    color: #526b79;
+}
+
+.civix-hero .btn-primary {
+    background: #087d78;
+    color: #ffffff;
+}
