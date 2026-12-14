@@ -1200,4 +1200,33 @@ footer { margin-top: 65px; padding: 48px clamp(22px, 7vw, 100px) 20px; backgroun
     .civix-hero .floating-note {
         animation: none;
     }
+}/* CIVIX STUDENT PHOTO */
+
+.civix-hero .hero-art {
+    position: relative;
+    isolation: isolate;
+}
+
+.civix-students-photo {
+    position: absolute;
+    z-index: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 28px;
+    opacity: 0.95;
+}
+
+/* Keep floating cards visible */
+.civix-hero .hero-main-card,
+.civix-hero .floating-note {
+    z-index: 3;
+}
+
+.civix-hero .hero-circle {
+    z-index: 1;
+    pointer-events: none;
 }
